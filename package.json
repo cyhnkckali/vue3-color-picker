@@ -37,7 +37,7 @@
     "solid"
   ],
   "author": {
-    "name": "Ceyhun Küçükali",
+    "name": "Ceyhun K\u00fc\u00e7\u00fckali",
     "email": "cyhnkckali@gmail.com"
   },
   "scripts": {
@@ -60,5 +60,9 @@
     "vite-plugin-dts": "^4.5.4",
     "vue": "^3.3.8",
     "vue-tsc": "^3.2.5"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "git+https://github.com/cyhnkckali/vue3-color-picker/issues"
   }
 }
