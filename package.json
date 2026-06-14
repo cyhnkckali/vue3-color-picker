@@ -60,5 +60,6 @@
     "vite-plugin-dts": "^4.5.4",
     "vue": "^3.3.8",
     "vue-tsc": "^3.2.5"
-  }
+  },
+  "license": "Unlicense"
 }
